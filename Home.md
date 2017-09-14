@@ -91,7 +91,7 @@ The asset forfeiture and close vigilance on additions to the XDC blockchain mimi
 
 This section outlines the individual components of the XDC protocol. In the following sections, we have outlined the different components of the protocol that make up different type of nodes on the XDC blockchain. Certain nodes will require fewer components from the protocol than other depending on the functionality necessary.  
 
-![b][https://github.com/XinFinorg/Documentation/blob/master/images/Fig2.jpg]
+![b](https://github.com/XinFinorg/Documentation/blob/master/images/Fig2.jpg)
 
 ### 2.4.1 Administration Manager 
 
@@ -103,7 +103,7 @@ The Administration Manager lives in the heart of the XDC protocol. The activity 
 
 The Data Model is the part of the Administration Manager where the structure of the data that is to be stored on the blockchain is defined. The public state of blockchain has a predefined data model that is stored in here. The private state of the blockchain can inherit this data model extant, make changes to it, or create an entire new structure according to the use case.  
 
-![c][https://github.com/XinFinorg/Documentation/blob/master/images/Fig3.jpg]
+![c](https://github.com/XinFinorg/Documentation/blob/master/images/Fig3.jpg)
 
 #### 2.4.1.2 Messaging
 
