@@ -237,7 +237,7 @@ Party A accesses the marketplace where service providers, Party B advertises its
 
 11. The loan amount is repaid and the Smart Contract terminates after all the payouts are distributed amongst the constituents as depicted in Figure 12. 
 
-![l](fig12)
+![l](https://github.com/XinFinorg/Documentation/blob/master/images/Fig12.jpg)
 
 # 4. Blockchain applications 
  
