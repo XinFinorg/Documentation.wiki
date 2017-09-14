@@ -63,7 +63,7 @@ A very important aspect of a distributed databases is the network architecture. 
  
 Fully public blockchains like Bitcoin and Ethereum rely on a certain number of long term stable nodes. Consortium blockchains are similarly structured but with more selective inclusion clauses and centralization is a not an inherently undesirable quality in blockchain architectures. Enterprises depend heavily on centralization and it may be hard to make a blanket case for decentralization across regulated fiduciary institutions.  
 
-![a](https://i.imgur.com/GO6YLqI.jpg)
+![a](https://github.com/XinFinorg/Documentation/blob/master/images/Fig1.jpg)
 
 ## 2.3 Hybrid Network Architecture 
  
