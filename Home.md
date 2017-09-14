@@ -1,3 +1,35 @@
+### Table of Contents
+
+* [The Blockchain Paradigm](#the-blockchain-paradigm)
+    * [History](#history)
+    * [Bitcoin As A State Transition System](#bitcoin-as-a-state-transition-system)
+    * [Mining](#mining)
+    * [Merkle Trees](#merkle-trees)
+    * [Alternative Blockchain Applications](#alternative-blockchain-applications)
+    * [Scripting](#scripting)
+* [Ethereum](#ethereum)
+    * [Ethereum Accounts](#ethereum-accounts)
+    * [Messages and Transactions](#messages-and-transactions)
+    * [Ethereum State Transition Function](#ethereum-state-transition-function)
+    * [Code Execution](#code-execution)
+    * [Blockchain and Mining](#blockchain-and-mining)
+* [Applications](#applications)
+    * [Token Systems](#token-systems)
+    * [Financial derivatives](#financial-derivatives-and-stable-value-currencies)
+    * [Identity and Reputation Systems](#identity-and-reputation-systems)
+    * [Decentralized File Storage](#decentralized-file-storage)
+    * [Decentralized Autonomous Organizations](#decentralized-autonomous-organizations)
+    * [Further Applications](#further-applications)
+* [Miscellanea And Concerns](#miscellanea-and-concerns)
+    * [Modified GHOST Implementation](#modified-ghost-implementation)
+    * [Fees](#fees)
+    * [Computation And Turing-Completeness](#computation-and-turing-completeness)
+    * [Currency And Issuance](#currency-and-issuance)
+    * [Mining Centralization](#mining-centralization)
+    * [Scalability](#scalability)
+* [Conclusion](#conclusion)
+* [Notes, References and Further Reading](#notes-references-and-further-reading)
+
 # 1. The Blockchain Paradigm
 
 ## History 
