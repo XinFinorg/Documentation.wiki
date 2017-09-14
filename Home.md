@@ -20,7 +20,7 @@
     * [Resource Monitoring](#rm)
     * [Smart Contracts](#sm)
     * [Security, highly audited standardized contracts](#shasc)
-    * [Marketplace of smart contracts](#mosm)
+    * [Marketplace of smart contracts](#mosc)
 * [Conclusion](#conclusion)
 * [Notes, References and Further Reading](#ref)
 
@@ -287,7 +287,7 @@ Smart contracts are the truly innovative invention in the blockchain paradigm. W
 
 Our solution to this problem is straightforward. Since the XDC ecosystem belongs to the consortium blockchain paradigm, we plan to allow only comprehensively audited smart contracts. This will ensure not just the security of the XDC ecosystem, but also create a standardization that has secondary benefits in a number of fiduciary use cases.  
  
-## <a name="mosc">4.5 ‘Marketplace of smart contracts’</a> 
+## <a name="mosc">4.5 Marketplace of smart contracts</a> 
  
 As the XDC blockchain gains maturity, we envision a regulated marketplace with a well-defined process of security auditability. Smart contract writing firms will undertake creation of standardized contracts for general financial use cases but will also cater to more customized applications. Entirely separate auditing firms will ensure the infallibility of these smart contracts. Our aim is to ensure hacks like the DAO don't happen on the XDC blockchain. 
 Page Break
