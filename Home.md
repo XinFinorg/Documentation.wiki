@@ -14,23 +14,15 @@
     * [Forking Quorum](#fq)
     * [The XDC Nodes](#txn)
     * [Design Considerations](#dc)
-
-* [Applications](#applications)
-    * [Token Systems](#token-systems)
-    * [Financial derivatives](#financial-derivatives-and-stable-value-currencies)
-    * [Identity and Reputation Systems](#identity-and-reputation-systems)
-    * [Decentralized File Storage](#decentralized-file-storage)
-    * [Decentralized Autonomous Organizations](#decentralized-autonomous-organizations)
-    * [Further Applications](#further-applications)
-* [Miscellanea And Concerns](#miscellanea-and-concerns)
-    * [Modified GHOST Implementation](#modified-ghost-implementation)
-    * [Fees](#fees)
-    * [Computation And Turing-Completeness](#computation-and-turing-completeness)
-    * [Currency And Issuance](#currency-and-issuance)
-    * [Mining Centralization](#mining-centralization)
-    * [Scalability](#scalability)
+* [3. A real world use case](#arwuc)
+* [4. Blockchain Applications](#ba)
+    * [Asset Valuation and Financing](#avaf)
+    * [Resource Monitoring](#rm)
+    * [Smart Contracts](#sm)
+    * [Security, highly audited standardized contracts](#shasc)
+    * [Marketplace of smart contracts](#mosm)
 * [Conclusion](#conclusion)
-* [Notes, References and Further Reading](#notes-references-and-further-reading)
+* [Notes, References and Further Reading](#ref)
 
 # <a name="tbp">1. The Blockchain Paradigm</a>
 
@@ -310,7 +302,7 @@ The XDC blockchain attempts to solve this problem of secluded ecosystems with hi
 
 The XDC blockchain aims to bring together the significant advantages of public blockchains and the necessary restrictions of permissioned blockchains to create an ecosystem that is enterprise ready. The tiered membership rules for participation in the XDC network allows for robust mechanisms in maintaining network integrity. In addition, controlling network participation, creates an environment of standardized relationships that allow for the focus to be on what is important: business.  
 
-# References: 
+# <a name="ref">References:</a>
 
 1. Nakamoto, Satoshi. Bitcoin: A Peer-to-Peer Electronic Cash System: Cryptography Mailing List, 2008. 
 2. Swan, Melanie. Blockchain: Blueprint For a New Economy: Sebastopol, O’Reilly, 2015. 
