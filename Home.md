@@ -296,4 +296,4 @@ The XDC blockchain aims to bring together the significant advantages of public b
 [fig9]: https://github.com/XinFinorg/Documentation/images/Fig9.jpg "i"
 [fig10]: https://github.com/XinFinorg/Documentation/images/Fig10.jpg "j"
 [fig11]: https://github.com/XinFinorg/Documentation/images/Fig11.jpg "k"
-[fig12]: https://github.com/XinFinorg/Documentation/images/Fig12.jpg "l"
+[fig12]: https://github.com/XinFinorg/Documentation/blob/master/images/Fig12.jpg "l"
